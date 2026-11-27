@@ -12,52 +12,11 @@ Sinh viên thực hiện 2 bước ngắn gọn trong thời gian 20 - 25 phút 
 
                                                 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
                                                            Bài làm
 
 
 Viết lại chữ trong giỏ hàng cho vừa giới hạn ký tự 
-Vị trí
-	Chữ hiển thị hiện tại
-	Lỗi sai
-	Sửa lại
-	Giới hạn tối đa
-	1. Nút bấm chính (CTA)
-	Gửi dữ liệu
-	Câu từ khô khan và làm người sử dụng không biết nút đó làm gì.
-	Đặt hàng 88.000đ
-	  ký tự
-	2. Nhắc ưu đãi phí ship
-	Bạn chọn chưa đủ món nên không được giảm phí giao hàng!
-	Đổ lỗi cho khách hàng 
-	Bạn mua còn thiếu 28.000đ để được giảm phí ship 15.000đ
-	        ký tự
-	3. Báo ví không đủ tiền
-	Lỗi 402: Payment_Declined. Giao dịch bị từ chối.
-	Dùng mã vô nghĩa làm người dùng không hiểu đang bị gặp lỗi gì
-	Bạn thanh toán chưa đủ tiền cần nạp thêm hoặc chọn phương thức khác
-	        ký tự
+Vị trí                                    Chữ hiển thị hiện tại                                      Lỗi sai                                                              Sửa lại                                                               Giới hạn tối đa
+1. Nút bấm chính (CTA)                    Gửi dữ liệu                                                Câu từ khô khan và làm người sử dụng không biết nút đó làm gì.       Đặt hàng 88.000đ                                                      Tối đa 20 ký tự
+2. Nhắc ưu đãi phí ship                   Bạn chọn chưa đủ món nên không được giảm phí giao hàng!    Đổ lỗi cho khách hàng                                                Bạn mua còn thiếu 28.000đ để được giảm phí ship 15.000đ               Tối đa 60 ký tự
+3. Báo ví không đủ tiền                   Lỗi 402: Payment_Declined. Giao dịch bị từ chối.           Dùng mã vô nghĩa làm người dùng không hiểu đang bị gặp lỗi gì        Bạn thanh toán chưa đủ tiền cần nạp thêm hoặc chọn phương thức khác   Tối đa 60 ký tự
